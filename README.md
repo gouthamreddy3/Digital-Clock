@@ -34,7 +34,12 @@ Digital-Clock/
 3. Open `index.html` in a web browser.
 
 ## Deployment
-The project will be hosted using GitHub Pages.
+## Live Website
+
+[Click here to use TIMEFLOW – Digital Clock](https://gouthamreddy3.github.io/Digital-Clock/)
+
+## Deployment
+The project is deployed using GitHub Pages. Users can access it directly through a web browser without installing any software.
 
 ## Author
 Goutham 
